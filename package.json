@@ -13,5 +13,14 @@
   "dependencies": {
     "@tailwindcss/vite": "^4.1.14",
     "tailwindcss": "^4.1.14"
-  }
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RichelleAnne09/Tailwind101.git"
+  },
+  "bugs": {
+    "url": "https://github.com/RichelleAnne09/Tailwind101/issues"
+  },
+  "homepage": "https://github.com/RichelleAnne09/Tailwind101#readme"
 }
