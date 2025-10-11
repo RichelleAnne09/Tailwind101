@@ -1,1 +1,29 @@
 @import "tailwindcss";
+
+
+.con{
+    @apply bg-pink-600 
+
+}
+.ig{
+    @apply  class="text-center
+}
+
+.si{
+    @apply bg-pink-200 m-0 p-10 rounded-2xl shadow-sm lg:flex lg:gap-5
+
+}
+
+.se{
+     @apply  text-4xl lg:text-5xl text-blue-400 font-serif
+}
+
+.il{
+    @apply cols-span-1 bg-amber-400 p-5 rounded-sm text-center
+}
+
+   
+    
+
+
+
